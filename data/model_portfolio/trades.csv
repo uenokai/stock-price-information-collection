@@ -75,3 +75,39 @@ date,portfolio,ticker,name,market,side,price,reason
 2026-11-02,composite,MO,Altria,us,buy,78.02999877929688,rebalance
 2026-11-02,composite,COP,ConocoPhillips,us,buy,154.02999877929688,rebalance
 2026-11-02,composite,AMGN,Amgen,us,buy,466.010009765625,rebalance
+2026-12-01,momentum,6920.T,レーザーテック,japan,sell,34590.0,rebalance
+2026-12-01,momentum,5802.T,住友電気工業,japan,sell,1486.0,rebalance
+2026-12-01,momentum,MRK,Merck,us,sell,142.16000366210938,rebalance
+2026-12-01,momentum,KLAC,KLA,us,sell,145.97000122070312,rebalance
+2026-12-01,momentum,CSCO,Cisco Systems,us,sell,98.12999725341797,rebalance
+2026-12-01,momentum,BMY,Bristol-Myers Squibb,us,sell,62.150001525878906,rebalance
+2026-12-01,momentum,6532.T,ベイカレント・コンサルティング,japan,buy,13885.0,rebalance
+2026-12-01,momentum,9104.T,商船三井,japan,buy,6856.0,rebalance
+2026-12-01,momentum,XOM,Exxon Mobil,us,buy,161.5,rebalance
+2026-12-01,momentum,CVX,Chevron,us,buy,211.99000549316406,rebalance
+2026-12-01,momentum,EOG,EOG Resources,us,buy,151.52000427246094,rebalance
+2026-12-01,momentum,SLB,SLB,us,buy,49.41999816894531,rebalance
+2026-12-01,composite,9503.T,関西電力,japan,sell,2726.5,rebalance
+2026-12-01,composite,4507.T,塩野義製薬,japan,sell,3356.0,rebalance
+2026-12-01,composite,8750.T,第一生命ホールディングス,japan,sell,1862.5,rebalance
+2026-12-01,composite,2503.T,キリンホールディングス,japan,sell,3119.0,rebalance
+2026-12-01,composite,6273.T,SMC,japan,sell,60860.0,rebalance
+2026-12-01,composite,6326.T,クボタ,japan,sell,2524.5,rebalance
+2026-12-01,composite,7269.T,スズキ,japan,sell,2228.5,rebalance
+2026-12-01,composite,AMZN,Amazon,us,sell,258.739990234375,rebalance
+2026-12-01,composite,CAT,Caterpillar,us,sell,572.280029296875,rebalance
+2026-12-01,composite,AMGN,Amgen,us,sell,466.5199890136719,rebalance
+2026-12-01,composite,NEE,NextEra Energy,us,sell,85.0,rebalance
+2026-12-01,composite,VRTX,Vertex Pharmaceuticals,us,sell,517.72998046875,rebalance
+2026-12-01,composite,9101.T,日本郵船,japan,buy,6866.0,rebalance
+2026-12-01,composite,4385.T,メルカリ,japan,buy,3365.0,rebalance
+2026-12-01,composite,7735.T,SCREENホールディングス,japan,buy,7952.0,rebalance
+2026-12-01,composite,6532.T,ベイカレント・コンサルティング,japan,buy,13885.0,rebalance
+2026-12-01,composite,9104.T,商船三井,japan,buy,6856.0,rebalance
+2026-12-01,composite,8015.T,豊田通商,japan,buy,6393.0,rebalance
+2026-12-01,composite,6723.T,ルネサスエレクトロニクス,japan,buy,2775.0,rebalance
+2026-12-01,composite,CVX,Chevron,us,buy,211.99000549316406,rebalance
+2026-12-01,composite,META,Meta Platforms,us,buy,633.469970703125,rebalance
+2026-12-01,composite,BMY,Bristol-Myers Squibb,us,buy,62.150001525878906,rebalance
+2026-12-01,composite,REGN,Regeneron Pharmaceuticals,us,buy,969.5999755859375,rebalance
+2026-12-01,composite,ABBV,AbbVie,us,buy,291.1000061035156,rebalance
