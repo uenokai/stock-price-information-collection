@@ -1,76 +1,76 @@
 # 候補リスト (週次財務指標による絞り込み結果)
 
-- 生成日時: 2026-12-19 10:00 JST
+- 生成日時: 2026-12-26 10:57 JST
 - 対象銘柄: 222 銘柄 → 候補リスト: 60 銘柄
 - 点数は業種内の順位の重み付き平均 (0〜1、高いほど良い)。
   指標の詳細と重みは `config.yaml` を参照。
 
-## 前回からの入れ替え (新規 5 / 除外 5)
+## 前回からの入れ替え (新規 6 / 除外 6)
 
-- 新規追加: 2801.T キッコーマン、9843.T ニトリホールディングス、9531.T 東京ガス、4519.T 中外製薬、USB U.S. Bancorp
-- 除外: 5802.T 住友電気工業、META Meta Platforms、NEE NextEra Energy、PM Philip Morris International、BMY Bristol-Myers Squibb
+- 新規追加: 4063.T 信越化学工業、7741.T HOYA、6981.T 村田製作所、V Visa、CME CME Group、5802.T 住友電気工業
+- 除外: 5713.T 住友金属鉱山、8002.T 丸紅、ADI Analog Devices、8053.T 住友商事、8604.T 野村ホールディングス、USB U.S. Bancorp
 
 | # | 銘柄コード | 銘柄名 | 市場 | 業種 | 点数 | ROE | 売上成長 | PER | PBR | 株価上昇率 | 指標数 |
 |--:|---|---|---|---|--:|--:|--:|--:|--:|--:|--:|
-| 1 | MU | Micron Technology | us | Technology | 0.903 | 88.3% | 379.3% | 7.3 | 6.6 | +206.8% | 9 |
-| 2 | 4503.T | アステラス製薬 | japan | Healthcare | 0.783 | 21.4% | 20.1% | 12.3 | 2.4 | +40.7% | 9 |
-| 3 | 9101.T | 日本郵船 | japan | Industrials | 0.767 | 10.2% | 33.8% | 8.8 | 0.8 | +45.0% | 9 |
-| 4 | 6532.T | ベイカレント・コンサルティング | japan | Industrials | 0.718 | 41.6% | 41.5% | 52.6 | 21.3 | +92.3% | 9 |
-| 5 | 9766.T | コナミグループ | japan | Communication Services | 0.713 | 23.3% | 39.6% | 23.8 | 6.9 | +32.0% | 9 |
-| 6 | 9104.T | 商船三井 | japan | Industrials | 0.709 | 9.7% | 24.5% | 8.3 | 0.8 | +56.5% | 9 |
-| 7 | MO | Altria | us | Consumer Defensive | 0.700 | — | 3.6% | 15.8 | — | +39.4% | 6 |
-| 8 | NVDA | NVIDIA | us | Technology | 0.694 | 117.4% | 103.2% | 15.2 | 12.7 | -12.3% | 9 |
-| 9 | EOG | EOG Resources | us | Energy | 0.690 | 25.8% | 42.7% | 9.1 | 2.2 | +47.5% | 9 |
-| 10 | 5713.T | 住友金属鉱山 | japan | Basic Materials | 0.690 | 10.7% | 27.8% | 7.9 | 0.8 | +23.4% | 9 |
-| 11 | 6857.T | アドバンテスト | japan | Technology | 0.690 | 65.4% | 81.7% | 37.2 | 18.5 | +31.7% | 9 |
-| 12 | 8411.T | みずほフィナンシャルグループ | japan | Financial Services | 0.685 | 13.1% | 17.8% | 12.3 | 1.6 | +41.4% | 8 |
-| 13 | 4507.T | 塩野義製薬 | japan | Healthcare | 0.681 | 15.2% | 65.3% | 11.4 | 1.6 | +20.8% | 9 |
-| 14 | REGN | Regeneron Pharmaceuticals | us | Healthcare | 0.680 | 14.9% | 36.3% | 22.8 | 3.1 | +28.8% | 9 |
-| 15 | CVX | Chevron | us | Energy | 0.678 | 13.9% | 34.8% | 14.7 | 2.0 | +51.4% | 9 |
-| 16 | LRCX | Lam Research | us | Technology | 0.674 | 70.1% | 54.4% | 29.4 | 17.7 | +37.0% | 9 |
-| 17 | TGT | Target | us | Consumer Defensive | 0.672 | 29.0% | 7.1% | 15.9 | 4.1 | +69.0% | 9 |
-| 18 | ABNB | Airbnb | us | Consumer Cyclical | 0.668 | 35.8% | 18.9% | 34.6 | 11.7 | +37.1% | 9 |
-| 19 | COP | ConocoPhillips | us | Energy | 0.666 | 17.7% | 29.3% | 13.7 | 2.3 | +58.1% | 9 |
-| 20 | 8591.T | オリックス | japan | Financial Services | 0.664 | 19.7% | 2.1% | 6.0 | 1.1 | +26.9% | 9 |
-| 21 | 8306.T | 三菱UFJフィナンシャル・グループ | japan | Financial Services | 0.661 | 9.6% | 21.0% | 12.3 | 1.5 | +33.5% | 8 |
-| 22 | 7832.T | バンダイナムコホールディングス | japan | Consumer Cyclical | 0.660 | 18.2% | 16.5% | 28.2 | 4.9 | +65.0% | 8 |
-| 23 | AMAT | Applied Materials | us | Technology | 0.660 | 43.4% | 53.1% | 26.0 | 9.9 | +42.4% | 9 |
-| 24 | 7735.T | SCREENホールディングス | japan | Technology | 0.656 | 20.6% | 34.8% | 15.3 | 2.9 | +12.7% | 9 |
-| 25 | GOOGL | Alphabet | us | Communication Services | 0.655 | 44.3% | 24.7% | 14.8 | 5.3 | -4.6% | 9 |
-| 26 | 8015.T | 豊田通商 | japan | Industrials | 0.654 | 16.8% | 28.0% | 14.2 | 2.1 | +28.1% | 9 |
-| 27 | 4385.T | メルカリ | japan | Consumer Cyclical | 0.653 | 33.5% | 27.5% | 15.9 | 4.7 | +13.9% | 9 |
-| 28 | 8058.T | 三菱商事 | japan | Industrials | 0.651 | 11.7% | 18.3% | 17.1 | 1.9 | +35.9% | 9 |
-| 29 | 7936.T | アシックス | japan | Consumer Cyclical | 0.650 | 40.4% | 21.8% | 18.7 | 7.8 | +16.1% | 9 |
-| 30 | 6723.T | ルネサスエレクトロニクス | japan | Technology | 0.649 | 23.6% | 30.0% | 8.1 | 1.7 | +24.5% | 9 |
-| 31 | 9983.T | ファーストリテイリング | japan | Consumer Cyclical | 0.646 | 22.3% | 14.6% | 43.4 | 8.3 | +44.7% | 9 |
-| 32 | 6098.T | リクルートホールディングス | japan | Communication Services | 0.646 | 39.7% | 19.7% | 35.4 | 12.6 | +109.4% | 9 |
-| 33 | 2801.T 🆕 | キッコーマン | japan | Consumer Defensive | 0.636 | 12.3% | 11.2% | 24.5 | 2.8 | +32.5% | 9 |
-| 34 | 6301.T | 小松製作所 | japan | Industrials | 0.632 | 11.8% | 13.6% | 13.6 | 1.5 | +17.9% | 9 |
-| 35 | 4578.T | 大塚ホールディングス | japan | Healthcare | 0.631 | 12.6% | 11.3% | 16.6 | 2.0 | +33.0% | 9 |
-| 36 | 5108.T | ブリヂストン | japan | Consumer Cyclical | 0.627 | 12.1% | 10.2% | 19.3 | 1.4 | +22.9% | 9 |
-| 37 | 8002.T | 丸紅 | japan | Industrials | 0.626 | 14.4% | 26.0% | 12.7 | 1.7 | +16.1% | 8 |
-| 38 | ABBV | AbbVie | us | Healthcare | 0.624 | — | 10.3% | 49.0 | — | +31.3% | 6 |
-| 39 | 7269.T | スズキ | japan | Consumer Cyclical | 0.620 | 14.5% | 16.8% | 8.0 | 1.1 | -7.5% | 9 |
-| 40 | ANET | Arista Networks | us | Technology | 0.618 | 33.5% | 58.5% | 60.6 | 17.4 | +58.5% | 8 |
-| 41 | 3407.T | 旭化成 | japan | Industrials | 0.614 | 9.7% | 15.4% | 11.2 | 1.0 | +20.7% | 9 |
-| 42 | ADI | Analog Devices | us | Technology | 0.613 | 14.8% | 42.2% | 36.0 | 5.2 | +42.2% | 9 |
-| 43 | 3402.T | 東レ | japan | Consumer Cyclical | 0.610 | 6.4% | 12.9% | 18.9 | 1.1 | +35.1% | 9 |
-| 44 | UNP | Union Pacific | us | Industrials | 0.609 | 38.7% | 15.3% | 22.0 | 7.6 | +29.0% | 9 |
-| 45 | KO | Coca-Cola | us | Consumer Defensive | 0.608 | 40.6% | 7.4% | 27.4 | 10.7 | +41.5% | 9 |
-| 46 | 6861.T | キーエンス | japan | Technology | 0.607 | 15.6% | 36.8% | 33.7 | 5.0 | +33.2% | 8 |
-| 47 | 8766.T | 東京海上ホールディングス | japan | Financial Services | 0.606 | 6.3% | 18.6% | — | 2.0 | +60.2% | 8 |
-| 48 | VZ | Verizon | us | Communication Services | 0.606 | 15.8% | 1.5% | 12.7 | 2.0 | +20.4% | 9 |
-| 49 | 8053.T | 住友商事 | japan | Industrials | 0.605 | 13.6% | 12.6% | 11.8 | 1.6 | +31.9% | 9 |
-| 50 | DUK | Duke Energy | us | Utilities | 0.605 | 10.1% | 6.6% | 18.4 | 1.8 | +16.2% | 9 |
-| 51 | AMGN | Amgen | us | Healthcare | 0.605 | 78.4% | 8.5% | 27.6 | 17.9 | +43.0% | 9 |
-| 52 | LLY | Eli Lilly | us | Healthcare | 0.602 | 86.0% | 38.6% | 42.7 | 29.1 | +35.1% | 9 |
-| 53 | TXN | Texas Instruments | us | Technology | 0.600 | 39.7% | 27.7% | 38.9 | 14.3 | +70.3% | 9 |
-| 54 | SO | Southern Company | us | Utilities | 0.600 | 11.9% | 13.0% | 21.1 | 2.5 | +12.8% | 9 |
-| 55 | 8604.T | 野村ホールディングス | japan | Financial Services | 0.598 | 11.5% | 17.9% | 10.0 | 1.1 | +24.1% | 9 |
-| 56 | 9843.T 🆕 | ニトリホールディングス | japan | Consumer Cyclical | 0.597 | 9.4% | 4.4% | 20.5 | 1.8 | +34.8% | 9 |
-| 57 | 9531.T 🆕 | 東京ガス | japan | Utilities | 0.592 | 11.6% | 0.3% | 12.3 | 1.3 | +12.5% | 9 |
-| 58 | 8035.T | 東京エレクトロン | japan | Technology | 0.589 | 33.8% | 48.4% | 48.2 | 8.9 | +30.8% | 8 |
-| 59 | 4519.T 🆕 | 中外製薬 | japan | Healthcare | 0.587 | 25.3% | 21.5% | 23.2 | 5.6 | -12.7% | 8 |
-| 60 | USB 🆕 | U.S. Bancorp | us | Financial Services | 0.585 | 12.8% | 8.4% | 10.2 | 1.4 | +14.9% | 8 |
+| 1 | MU | Micron Technology | us | Technology | 0.919 | 104.5% | 366.3% | 6.9 | 4.7 | +128.2% | 9 |
+| 2 | 4503.T | アステラス製薬 | japan | Healthcare | 0.808 | 21.4% | 20.1% | 12.5 | 2.4 | +46.6% | 9 |
+| 3 | EOG | EOG Resources | us | Energy | 0.778 | 25.8% | 42.7% | 9.4 | 2.3 | +45.5% | 9 |
+| 4 | 9101.T | 日本郵船 | japan | Industrials | 0.768 | 10.2% | 33.8% | 9.2 | 0.9 | +42.6% | 9 |
+| 5 | 9766.T | コナミグループ | japan | Communication Services | 0.728 | 23.3% | 39.6% | 23.9 | 7.0 | +41.9% | 9 |
+| 6 | 6532.T | ベイカレント・コンサルティング | japan | Industrials | 0.719 | 41.6% | 41.5% | 55.4 | 22.5 | +116.8% | 9 |
+| 7 | 9104.T | 商船三井 | japan | Industrials | 0.707 | 9.7% | 24.5% | 8.8 | 0.8 | +51.9% | 9 |
+| 8 | 6857.T | アドバンテスト | japan | Technology | 0.701 | 65.4% | 81.7% | 33.8 | 16.8 | +18.3% | 9 |
+| 9 | TGT | Target | us | Consumer Defensive | 0.696 | 29.0% | 7.1% | 14.4 | 3.9 | +93.2% | 9 |
+| 10 | 4507.T | 塩野義製薬 | japan | Healthcare | 0.689 | 15.2% | 65.3% | 11.7 | 1.6 | +25.1% | 9 |
+| 11 | 8411.T | みずほフィナンシャルグループ | japan | Financial Services | 0.687 | 13.1% | 17.8% | 12.6 | 1.6 | +35.4% | 8 |
+| 12 | 4385.T | メルカリ | japan | Consumer Cyclical | 0.683 | 33.5% | 27.5% | 16.5 | 4.7 | +20.2% | 9 |
+| 13 | REGN | Regeneron Pharmaceuticals | us | Healthcare | 0.680 | 14.9% | 36.3% | 23.2 | 3.1 | +26.3% | 9 |
+| 14 | MO | Altria | us | Consumer Defensive | 0.673 | — | 3.6% | 16.0 | — | +36.0% | 6 |
+| 15 | 8591.T | オリックス | japan | Financial Services | 0.672 | 19.7% | 2.1% | 6.2 | 1.1 | +28.8% | 9 |
+| 16 | NVDA | NVIDIA | us | Technology | 0.671 | 117.4% | 103.2% | 15.2 | 12.8 | -17.7% | 9 |
+| 17 | 7936.T | アシックス | japan | Consumer Cyclical | 0.670 | 40.4% | 21.8% | 18.6 | 7.8 | +19.9% | 9 |
+| 18 | COP | ConocoPhillips | us | Energy | 0.666 | 17.7% | 29.3% | 14.0 | 2.4 | +49.4% | 9 |
+| 19 | 8306.T | 三菱UFJフィナンシャル・グループ | japan | Financial Services | 0.666 | 9.6% | 21.0% | 12.5 | 1.5 | +32.0% | 8 |
+| 20 | AMAT | Applied Materials | us | Technology | 0.665 | 43.4% | 53.1% | 23.6 | 9.0 | +25.0% | 9 |
+| 21 | 6723.T | ルネサスエレクトロニクス | japan | Technology | 0.661 | 23.6% | 30.0% | 7.7 | 1.6 | +15.3% | 9 |
+| 22 | 7832.T | バンダイナムコホールディングス | japan | Consumer Cyclical | 0.660 | 18.2% | 16.5% | 28.7 | 4.9 | +75.1% | 8 |
+| 23 | 7735.T | SCREENホールディングス | japan | Technology | 0.660 | 20.6% | 34.8% | 14.0 | 2.6 | +8.3% | 9 |
+| 24 | 4578.T | 大塚ホールディングス | japan | Healthcare | 0.654 | 12.6% | 11.3% | 16.7 | 2.0 | +40.0% | 9 |
+| 25 | LRCX | Lam Research | us | Technology | 0.651 | 70.1% | 54.4% | 26.7 | 16.1 | +12.3% | 9 |
+| 26 | 4063.T 🆕 | 信越化学工業 | japan | Basic Materials | 0.650 | 11.7% | 15.6% | 20.2 | 2.2 | +21.1% | 9 |
+| 27 | 8058.T | 三菱商事 | japan | Industrials | 0.650 | 11.7% | 18.3% | 17.6 | 1.9 | +38.8% | 9 |
+| 28 | 9983.T | ファーストリテイリング | japan | Consumer Cyclical | 0.646 | 22.3% | 14.6% | 43.3 | 8.2 | +55.8% | 9 |
+| 29 | 6098.T | リクルートホールディングス | japan | Communication Services | 0.646 | 39.7% | 19.7% | 34.9 | 12.4 | +112.7% | 9 |
+| 30 | 5108.T | ブリヂストン | japan | Consumer Cyclical | 0.637 | 12.1% | 10.2% | 19.8 | 1.5 | +24.9% | 9 |
+| 31 | ABBV | AbbVie | us | Healthcare | 0.636 | — | 10.3% | 50.7 | — | +35.2% | 6 |
+| 32 | CVX | Chevron | us | Energy | 0.634 | 13.9% | 34.8% | 15.1 | 2.1 | +43.7% | 9 |
+| 33 | ABNB | Airbnb | us | Consumer Cyclical | 0.632 | 35.8% | 18.9% | 34.8 | 11.7 | +27.0% | 9 |
+| 34 | 7269.T | スズキ | japan | Consumer Cyclical | 0.628 | 14.5% | 16.8% | 8.5 | 1.2 | +2.2% | 9 |
+| 35 | GOOGL | Alphabet | us | Communication Services | 0.628 | 44.3% | 24.7% | 15.3 | 5.5 | -11.1% | 9 |
+| 36 | 3402.T | 東レ | japan | Consumer Cyclical | 0.625 | 6.4% | 12.9% | 19.0 | 1.1 | +40.5% | 9 |
+| 37 | 6301.T | 小松製作所 | japan | Industrials | 0.625 | 11.8% | 13.6% | 14.1 | 1.6 | +16.7% | 9 |
+| 38 | 2801.T | キッコーマン | japan | Consumer Defensive | 0.624 | 12.3% | 11.2% | 25.1 | 2.8 | +32.5% | 9 |
+| 39 | 6861.T | キーエンス | japan | Technology | 0.620 | 15.6% | 36.8% | 34.9 | 5.1 | +32.0% | 8 |
+| 40 | VZ | Verizon | us | Communication Services | 0.614 | 15.8% | 1.5% | 13.0 | 2.0 | +26.0% | 9 |
+| 41 | AMGN | Amgen | us | Healthcare | 0.613 | 78.4% | 8.5% | 27.6 | 18.0 | +46.7% | 9 |
+| 42 | KO | Coca-Cola | us | Consumer Defensive | 0.608 | 40.6% | 7.4% | 27.6 | 10.8 | +42.4% | 9 |
+| 43 | 8015.T | 豊田通商 | japan | Industrials | 0.606 | 16.8% | 28.0% | 14.6 | 2.2 | +15.6% | 9 |
+| 44 | DUK | Duke Energy | us | Utilities | 0.605 | 10.1% | 6.6% | 18.9 | 1.9 | +16.0% | 9 |
+| 45 | 8766.T | 東京海上ホールディングス | japan | Financial Services | 0.604 | 6.3% | 18.6% | — | 2.1 | +64.6% | 8 |
+| 46 | UNP | Union Pacific | us | Industrials | 0.603 | 38.7% | 15.3% | 22.5 | 7.8 | +26.1% | 9 |
+| 47 | 8035.T | 東京エレクトロン | japan | Technology | 0.602 | 33.8% | 48.4% | 45.8 | 8.3 | +22.8% | 8 |
+| 48 | SO | Southern Company | us | Utilities | 0.600 | 11.9% | 13.0% | 21.7 | 2.6 | +12.5% | 9 |
+| 49 | 9843.T | ニトリホールディングス | japan | Consumer Cyclical | 0.597 | 9.4% | 4.4% | 20.3 | 1.8 | +33.6% | 9 |
+| 50 | TXN | Texas Instruments | us | Technology | 0.592 | 39.7% | 27.7% | 38.1 | 14.0 | +49.1% | 9 |
+| 51 | 9531.T | 東京ガス | japan | Utilities | 0.592 | 11.6% | 0.3% | 12.5 | 1.3 | +9.0% | 9 |
+| 52 | 3407.T | 旭化成 | japan | Industrials | 0.588 | 9.7% | 15.4% | 11.3 | 1.0 | +16.0% | 9 |
+| 53 | 4519.T | 中外製薬 | japan | Healthcare | 0.587 | 25.3% | 21.5% | 23.8 | 5.7 | -9.5% | 8 |
+| 54 | LLY | Eli Lilly | us | Healthcare | 0.586 | 86.0% | 38.6% | 43.8 | 29.9 | +32.1% | 9 |
+| 55 | 7741.T 🆕 | HOYA | japan | Healthcare | 0.586 | 27.7% | 11.2% | 29.7 | 8.2 | +1.2% | 9 |
+| 56 | ANET | Arista Networks | us | Technology | 0.585 | 33.5% | 58.5% | 62.9 | 18.0 | +28.4% | 8 |
+| 57 | 6981.T 🆕 | 村田製作所 | japan | Technology | 0.582 | 10.7% | 20.9% | 33.0 | 3.4 | +47.9% | 9 |
+| 58 | V 🆕 | Visa | us | Financial Services | 0.581 | 63.5% | 13.2% | 35.9 | 23.3 | +18.9% | 9 |
+| 59 | CME 🆕 | CME Group | us | Financial Services | 0.578 | 16.1% | 13.0% | 25.9 | 4.3 | +16.1% | 9 |
+| 60 | 5802.T 🆕 | 住友電気工業 | japan | Consumer Cyclical | 0.578 | 16.2% | 17.1% | 15.6 | 1.7 | -21.5% | 9 |
 
 > 本レポートは機械的な判定結果であり、投資助言ではありません。
