@@ -111,3 +111,39 @@ date,portfolio,ticker,name,market,side,price,reason
 2026-12-01,composite,BMY,Bristol-Myers Squibb,us,buy,62.150001525878906,rebalance
 2026-12-01,composite,REGN,Regeneron Pharmaceuticals,us,buy,969.5999755859375,rebalance
 2026-12-01,composite,ABBV,AbbVie,us,buy,291.1000061035156,rebalance
+2027-01-01,momentum,7735.T,SCREENホールディングス,japan,sell,7415.0,rebalance
+2027-01-01,momentum,6971.T,京セラ,japan,sell,2983.5,rebalance
+2027-01-01,momentum,5713.T,住友金属鉱山,japan,sell,6212.0,rebalance
+2027-01-01,momentum,8035.T,東京エレクトロン,japan,sell,8136.0,rebalance
+2027-01-01,momentum,6723.T,ルネサスエレクトロニクス,japan,sell,2522.5,rebalance
+2027-01-01,momentum,8316.T,三井住友フィナンシャルグループ,japan,sell,2999.0,rebalance
+2027-01-01,momentum,ADI,Analog Devices,us,sell,350.5199890136719,rebalance
+2027-01-01,momentum,AMAT,Applied Materials,us,sell,286.239990234375,rebalance
+2027-01-01,momentum,LRCX,Lam Research,us,sell,172.2899932861328,rebalance
+2027-01-01,momentum,FCX,Freeport-McMoRan,us,sell,56.29999923706055,rebalance
+2027-01-01,momentum,SLB,SLB,us,sell,46.650001525878906,rebalance
+2027-01-01,momentum,4911.T,資生堂,japan,buy,3948.0,rebalance
+2027-01-01,momentum,7832.T,バンダイナムコホールディングス,japan,buy,7293.0,rebalance
+2027-01-01,momentum,8766.T,東京海上ホールディングス,japan,buy,597.2000122070312,rebalance
+2027-01-01,momentum,4502.T,武田薬品工業,japan,buy,7078.0,rebalance
+2027-01-01,momentum,9983.T,ファーストリテイリング,japan,buy,76500.0,rebalance
+2027-01-01,momentum,8058.T,三菱商事,japan,buy,5283.0,rebalance
+2027-01-01,momentum,ANET,Arista Networks,us,buy,228.02000427246094,rebalance
+2027-01-01,momentum,AMGN,Amgen,us,buy,470.3299865722656,rebalance
+2027-01-01,momentum,GILD,Gilead Sciences,us,buy,163.83999633789062,rebalance
+2027-01-01,momentum,DE,Deere,us,buy,615.510009765625,rebalance
+2027-01-01,momentum,FDX,FedEx,us,buy,308.4200134277344,rebalance
+2027-01-01,composite,5802.T,住友電気工業,japan,sell,1589.0,rebalance
+2027-01-01,composite,2914.T,日本たばこ産業,japan,sell,6169.0,rebalance
+2027-01-01,composite,5713.T,住友金属鉱山,japan,sell,6212.0,rebalance
+2027-01-01,composite,8015.T,豊田通商,japan,sell,6415.0,rebalance
+2027-01-01,composite,4578.T,大塚ホールディングス,japan,sell,12185.0,rebalance
+2027-01-01,composite,META,Meta Platforms,us,sell,703.1300048828125,rebalance
+2027-01-01,composite,BMY,Bristol-Myers Squibb,us,sell,55.29999923706055,rebalance
+2027-01-01,composite,9766.T,コナミグループ,japan,buy,32650.0,rebalance
+2027-01-01,composite,4507.T,塩野義製薬,japan,buy,3335.0,rebalance
+2027-01-01,composite,7936.T,アシックス,japan,buy,3920.0,rebalance
+2027-01-01,composite,8306.T,三菱UFJフィナンシャル・グループ,japan,buy,3100.0,rebalance
+2027-01-01,composite,7832.T,バンダイナムコホールディングス,japan,buy,7293.0,rebalance
+2027-01-01,composite,VZ,Verizon,us,buy,51.15999984741211,rebalance
+2027-01-01,composite,AMGN,Amgen,us,buy,470.3299865722656,rebalance
